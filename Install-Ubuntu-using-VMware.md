@@ -24,6 +24,3 @@ You will need:
 11. Be sure that **Power on this virtual machine after creation** check is enabled, and finally click on **Finish** button. 
 
 After clicking on **Next** button, the installation process will start.
-
-### Setting up the Ubuntu installation
-
