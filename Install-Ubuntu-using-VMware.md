@@ -1,7 +1,7 @@
 ## Installing Ubuntu 16.04 distribution
 You will need:
 - Processor i7 with at least 16 GB RAM and 100 GB free as minimum. 
-- VM Workstation 15 player or Oracle VM VirtualBox.
+- VM Workstation 15 player.
 - Image of ubuntu-16.04.6-desktop-amd64 distribution.
 
 ### Creating New Virtual Machine
