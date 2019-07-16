@@ -1,4 +1,3 @@
-## Up to date the Ubuntu installation
 You will need:
 - Virtual machine with Ubuntu 16.04 installed.
 - Internet connection.
