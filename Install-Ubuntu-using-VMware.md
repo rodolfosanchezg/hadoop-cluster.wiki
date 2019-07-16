@@ -10,7 +10,7 @@ You will need:
 3. Find and select in your computer folders the *ubuntu-16.04.6-desktop-amd64.iso* file and click on **Open** button. 
 4. Click on **Next** button.
 5. Fill basic information for the new Linux virtual machine as follows:
-	- Full name: ubuntu1
+	- Full name: ubuntu
 	- User name: ubuntu
 	- Password: ubuntu
 	- Confirm: ubuntu
