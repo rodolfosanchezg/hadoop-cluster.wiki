@@ -43,3 +43,16 @@ openjdk version "1.8.0_212"
 OpenJDK Runtime Environment (build 1.8.0_212-8u212-b03-0ubuntu1.16.04.1-b03)  
 OpenJDK 64-Bit Server VM (build 25.212-b03, mixed mode)
 ```
+### Create JAVA_HOME as environment variable
+1. In order to execute JAVA in Ubuntu, add $JAVA_HOME as environment variable with:
+```bash
+echo "JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64" | sudo tee -a /etc/environment
+```
+2. Update environment file
+ ```bash
+source /etc/environment
+```
+3. Test the $JAVA_HOME variable
+```bash
+echo $JAVA_HOME
+```
