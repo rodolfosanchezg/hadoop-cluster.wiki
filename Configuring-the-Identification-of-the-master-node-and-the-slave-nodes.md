@@ -22,5 +22,6 @@ sudo nano /etc/hostname
 ```bash
 ifconfig
 ```
+> Note: For this guided example, the `node1` and `node2` virtual machines have IP address 192.168.192.135 and 192.168.192.136, respectively.
 ### Create the hostname file on each node (master and slaves)
 1. 
