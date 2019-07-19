@@ -13,7 +13,7 @@ ssh-keygen -b 4096
 5. Also, Ubuntu will ask if you want to add a passphrase for the key. Press `Enter` key to leave it in blank, twice. 
 6. You will receive that public key has been saved in `/home/hadoop/.ssh/id_rsa.pub` file.
 
-### Copy key-pair in the three virtual machines of the cluster (`node0`, `node1` and `node2).
+### Copy key-pair in the three virtual machines of the cluster (`node0`, `node1` and `node2`).
 
 1. First, copy the public keys for `node0` virtual machine:
 ```bash
@@ -50,4 +50,7 @@ Welcome to Ubuntu 16.04.6 LTS (GNU/Linux 4.15.0-54-generic x86_64)
 
 New release '18.04.2 LTS' available.
 Run 'do-release-upgrade' to upgrade to it.
+
+hadoop@node0:~$
 ```
+7. Write `exit` to close SSH session. 
