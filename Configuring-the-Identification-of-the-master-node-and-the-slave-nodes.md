@@ -5,19 +5,21 @@
 ```bash
 sudo nano /etc/hostname
 ```
-2. Save and exit of editor with `Ctrl + O` and `Ctrl + X`.
-3. Take note of `inet addr:` information provided in the first  paragraph of the current ethernet interface.
+2. Save and exit of the editor with `Ctrl + O` and `Ctrl + X`.
+3. Take note of `inet addr:` information provided in the first paragraph of the current ethernet interface.
 ```bash
 ifconfig
 ```
-
+> Note: For this guided example, the `node0`virtual machine has IP address 192.168.192.134
 *For Slave Nodes*
 1. Edit and replace hostname information with `node1` or `node2`. These will be the slave nodes of the cluster system. 
 ```bash
 sudo nano /etc/hostname
 ```
-2. Save and exit of editor with `Ctrl + O` and `Ctrl + X`.
+2. Save and exit of the editor with `Ctrl + O` and `Ctrl + X`.
 3. Take note of `inet addr:` information provided in the first paragraph of the current ethernet interface.
 ```bash
 ifconfig
 ```
+### Create the hostname file on each node (master and slaves)
+1. 
