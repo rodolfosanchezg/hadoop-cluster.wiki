@@ -10,7 +10,8 @@ sudo nano /etc/hostname
 ```bash
 ifconfig
 ```
-> Note: For this guided example, the `node0`virtual machine has IP address 192.168.192.134
+> Note: For this guided example, the `node0` virtual machine has IP address 192.168.192.134
+
 *For Slave Nodes*
 1. Edit and replace hostname information with `node1` or `node2`. These will be the slave nodes of the cluster system. 
 ```bash
