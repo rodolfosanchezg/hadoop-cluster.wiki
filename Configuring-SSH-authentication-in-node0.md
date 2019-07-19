@@ -1,1 +1,53 @@
-## test
+### Create SSH authentication key-pair
+
+1. Login into `node0` virtual machine as `hadoop` user. 
+2. Open a **terminal** window. You should have the prompt as: 
+```bash
+hadoop@node0:~$ 
+```
+3. Create the SSH key-pair with: 
+```bash
+ssh-keygen -b 4096
+```
+4. Ubuntu will ask what file do you want to save the key. By default, you will receive `/home/hadoop/.ssh/id_rsa`. To accept this default configuration, hit `Enter` key. 
+5. Also, Ubuntu will ask if you want to add a passphrase for the key. Press `Enter` key to leave it in blank, twice. 
+6. You will receive that public key has been saved in `/home/hadoop/.ssh/id_rsa.pub` file.
+
+### Copy key-pair in the three virtual machines of the cluster (`node0`, `node1` and `node2).
+
+1. First, copy the public keys for `node0` virtual machine:
+```bash
+ssh-copy-id -i $HOME/.ssh/id_rsa.pub hadoop@node0
+```
+2. The system will ask about the authenticity of node0, so please respond `yes`.
+```bash
+The authenticity of host 'node0 (192.168.192.134)' can't be established.
+Are you sure you want to continue connecting (yes/no)? yes
+```
+3. Provide `hadoop` password for `node0`:
+```bash
+hadoop@node0's password: hadoop
+```
+4. The system shows that one key has been added. 
+```bash
+Number of key(s) added: 1
+```
+5. Test the successful action with log in as SSH secure connection with:
+```bash
+ssh hadoop@node0
+```
+6. You will recieve the following information if secure connection is successful.
+```bash
+hadoop@node0:~$ ssh hadoop@node0
+Welcome to Ubuntu 16.04.6 LTS (GNU/Linux 4.15.0-54-generic x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/advantage
+
+0 packages can be updated.
+0 updates are security updates.
+
+New release '18.04.2 LTS' available.
+Run 'do-release-upgrade' to upgrade to it.
+```
