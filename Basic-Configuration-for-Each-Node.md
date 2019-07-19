@@ -1,8 +1,3 @@
-You will need:
-- Virtual machine with Ubuntu 16.04 installed.
-- Internet connection.
-- Open a **terminal** window in Ubuntu.
-
 ### Update repositories list and install updated packages
 1. Update the list of repositories with:
 ```bash
