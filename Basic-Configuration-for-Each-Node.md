@@ -8,16 +8,6 @@ sudo apt-get update
 ```bash
 sudo apt-get upgrade
 ```
-### Hostname configuration and IP address information
-1. Edit and replace hostname information with `node0`. This will be the principal node of the cluster system. 
-```bash
-sudo nano /etc/hostname
-```
-2. Save and exit of editor with `Ctrl + O` and `Ctrl + X`.
-3. Take note of `inet addr:` information provided in the first  paragraph of the current ethernet interface.
-```bash
-ifconfig
-```
 ### SSH Client and Server Installation
 1. Install the SSH Client and Server which will allows to establish a secure connection between nodes. 
 ```bash
