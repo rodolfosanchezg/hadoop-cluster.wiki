@@ -1,6 +1,6 @@
 ### Hostname configuration and IP address information
 
-For Master Node
+*For Master Node*
 1. Edit and replace hostname information with `node0`. This will be the principal node of the cluster system. 
 ```bash
 sudo nano /etc/hostname
@@ -11,7 +11,7 @@ sudo nano /etc/hostname
 ifconfig
 ```
 
-For Slave Nodes
+*For Slave Nodes*
 1. Edit and replace hostname information with `node1` or `node2`. These will be the slave nodes of the cluster system. 
 ```bash
 sudo nano /etc/hostname
