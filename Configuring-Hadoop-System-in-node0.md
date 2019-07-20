@@ -15,4 +15,7 @@ java - auto mode
   slave java.1.gz: /usr/lib/jvm/java-8-openjdk-amd64/jre/man/man1/java.1.gz
 hadoop@node0:~$ 
 ```
-3. 
+3. Edit `~/hadoop/etc/hadoop/hadoop-env.sh` with `nano` command...
+```bash
+nano ~/hadoop/etc/hadoop/hadoop-env.sh
+```
