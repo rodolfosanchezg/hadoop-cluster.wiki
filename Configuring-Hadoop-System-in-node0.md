@@ -112,7 +112,7 @@ nano ~/hadoop/etc/hadoop/yarn-site.xml
 ### Configure slave nodes
 1. Edit `nano ~/hadoop/etc/hadoop/slaves` file: 
 ```bash
-nano nano ~/hadoop/etc/hadoop/slaves
+nano ~/hadoop/etc/hadoop/slaves
 ```
 2. Add information about hostnames of slave nodes:
 ```bash
