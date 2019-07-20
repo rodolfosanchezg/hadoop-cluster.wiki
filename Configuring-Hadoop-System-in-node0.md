@@ -1,4 +1,4 @@
-### Set JAVA_HOME as Hadoop environment variable
+### Set JAVA_HOME as a Hadoop environment variable
 1. Find the directory for Java with:
 ```bash
 update-alternatives --display java
@@ -40,7 +40,7 @@ nano ~/hadoop/etc/hadoop/core-site.xml
     <value>hdfs://node0:9000</value>
 </property>
 ```
-> Note: For this portion of code, check the identation in the xml file. 
+> Note: For this portion of code, check the indentation in the xml file. 
 3. Save and exit of the file with `Ctrl + O` and `Ctrl + X`.
 
 ### Set HDFS path
@@ -63,7 +63,7 @@ nano ~/hadoop/etc/hadoop/hdfs-site.xml
     <value>1</value>
 </property>
 ```
-> Note: For this portion of code, check the identation in the xml file. 
+> Note: For this portion of code, check the indentation in the xml file. 
 3. Save and exit of the file with `Ctrl + O` and `Ctrl + X`.
 
 ### Set YARN as Job Scheduler
@@ -85,3 +85,38 @@ nano mapred-site.xml
 ```
 > Note: For this portion of code, check the indentation in the xml file. 
 4. Save and exit of the file with `Ctrl + O` and `Ctrl + X`.
+
+### Set up YARN features
+1. Edit `yarn-site.xml` file: 
+```bash
+nano ~/hadoop/etc/hadoop/yarn-site.xml
+```
+2. Between the labels `<configuration>` add the following information:
+```xml
+<property>
+    <name>yarn.acl.enable</name>
+    <value>0</value>
+</property>
+<property>
+    <name>yarn.resourcemanager.hostname</name>
+    <value>node0</value>
+</property>
+<property>
+    <name>yarn.nodemanager.aux-services</name>
+    <value>mapreduce_shuffle</value>
+</property>
+```
+> Note: For this portion of code, check the indentation in the xml file. 
+3. Save and exit of the file with `Ctrl + O` and `Ctrl + X`.
+
+### Configure slave nodes
+1. Edit `nano ~/hadoop/etc/hadoop/slaves` file: 
+```bash
+nano nano ~/hadoop/etc/hadoop/slaves
+```
+2. Add information about hostnames of slave nodes:
+```bash
+node1
+node2
+```
+3. Save and exit of the file with `Ctrl + O` and `Ctrl + X`.
