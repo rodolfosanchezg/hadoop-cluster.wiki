@@ -19,3 +19,10 @@ hadoop@node0:~$
 ```bash
 nano ~/hadoop/etc/hadoop/hadoop-env.sh
 ```
+4. Find the portion of the file which contains 
+```bash
+# The java implementation to use.
+export JAVA_HOME=${JAVA_HOME}
+```
+and replace `${JAVA_HOME}` with `/usr/lib/jvm/java-8-openjdk-amd64/jre`
+5. Save and exit of the file with `Ctrl + O` and `Ctrl + X`.
