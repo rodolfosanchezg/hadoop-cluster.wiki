@@ -1,1 +1,27 @@
-### test
+### Set up of YARN containers of single node
+1. Edit `yarn-site.xml` file:
+```bash
+nano /home/hadoop/hadoop/etc/hadoop/yarn-site.xml
+```
+2. Between the labels <configuration> add the following information:
+```bash
+<property>
+    <name>yarn.nodemanager.resource.memory-mb</name>
+    <value>1536</value>
+</property>
+<property>
+    <name>yarn.scheduler.maximum-allocation-mb</name>
+    <value>1536</value>
+</property>
+<property>
+    <name>yarn.scheduler.minimum-allocation-mb</name>
+    <value>128</value>
+</property>
+<property>
+    <name>yarn.nodemanager.vmem-check-enabled</name>
+    <value>false</value>
+</property>
+```
+> Note: This configuration has been fitted for the availables resources of this virtual machine. For more information, check Installation of Ubuntu section. 
+
+3. Save and exit of editor with `Ctrl + O` and `Ctrl + X`.
