@@ -65,3 +65,23 @@ nano ~/hadoop/etc/hadoop/hdfs-site.xml
 ```
 > Note: For this portion of code, check the identation in the xml file. 
 3. Save and exit of the file with `Ctrl + O` and `Ctrl + X`.
+
+### Set YARN as Job Scheduler
+1. Rename the file `mapred-site.xml.template ` to `mapred-site.xml`, located in `~/hadoop/etc/hadoop`:
+```bash
+cd ~/hadoop/etc/hadoop
+mv mapred-site.xml.template mapred-site.xml
+```
+2. Edit `mapred-site.xml` file: 
+```bash
+nano mapred-site.xml
+```
+3. Between the labels `<configuration>` add the following information:
+```xml
+<property>
+    <name>mapreduce.framework.name</name>
+    <value>yarn</value>
+</property>
+```
+> Note: For this portion of code, check the indentation in the xml file. 
+4. Save and exit of the file with `Ctrl + O` and `Ctrl + X`.
