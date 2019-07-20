@@ -1,1 +1,18 @@
-## test
+### Set JAVA_HOME as Hadoop environment variable
+1. Find the directory for Java with:
+```bash
+update-alternatives --display java
+```
+2. Copy the path information in the line which contains `link currently` without `/bin/java` part. 
+```bash
+hadoop@node0:~$ update-alternatives --display java
+java - auto mode
+  link best version is /usr/lib/jvm/java-8-openjdk-amd64/jre/bin/java
+  link currently points to **/usr/lib/jvm/java-8-openjdk-amd64/jre/bin/java**
+  link java is /usr/bin/java
+  slave java.1.gz is /usr/share/man/man1/java.1.gz
+/usr/lib/jvm/java-8-openjdk-amd64/jre/bin/java - priority 1081
+  slave java.1.gz: /usr/lib/jvm/java-8-openjdk-amd64/jre/man/man1/java.1.gz
+hadoop@node0:~$ 
+```
+3. 
