@@ -19,6 +19,6 @@ nano /home/hadoop/.profile
 ```
 2. Add at the end of file the following line:
 ```bash
-PATH=/home/hadoop/hadoop/bin:/home/hadoop/hadoop/sbin:$PATH
+PATH="/home/hadoop/hadoop/bin:/home/hadoop/hadoop/sbin:$PATH"
 ```
 3. Save changes and exit of the editor with `Ctrl + O` and `Ctrl + X`.
