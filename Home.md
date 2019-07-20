@@ -5,4 +5,4 @@
 - [Basic Configuration for Each Node](https://github.com/rodolfosanchezg/hadoop-cluster/wiki/Basic-Configuration-for-Each-Node)
 - [Configuring the Identification of the master node and the slave nodes](https://github.com/rodolfosanchezg/hadoop-cluster/wiki/Configuring-the-Identification-of-the-master-node-and-the-slave-nodes)
 - [Configuring SSH authentication in node0](https://github.com/rodolfosanchezg/hadoop-cluster/wiki/Configuring-SSH-authentication-in-node0)
-- [https://github.com/rodolfosanchezg/hadoop-cluster/wiki/Hadoop-Installation](https://github.com/rodolfosanchezg/hadoop-cluster/wiki/Hadoop-Installation)
+- [Hadoop Installation](https://github.com/rodolfosanchezg/hadoop-cluster/wiki/Hadoop-Installation)
