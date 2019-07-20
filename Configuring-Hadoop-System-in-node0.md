@@ -27,3 +27,18 @@ export JAVA_HOME=${JAVA_HOME}
 and replace `${JAVA_HOME}` with `/usr/lib/jvm/java-8-openjdk-amd64/jre`
 
 5. Save and exit of the file with `Ctrl + O` and `Ctrl + X`.
+
+### Set NodeName location
+1. Edit `core-site.xml` file: 
+```bash
+nano ~/hadoop/etc/hadoop/core-site.xml
+```
+2. Between the labels `<configuration>` add the following information:
+```xml
+<property>
+    <name>fs.default.name</name>
+    <value>hdfs://node0:9000</value>
+</property>
+```
+> Note: For this portion of code, check the identation in the xml file. 
+3. 
