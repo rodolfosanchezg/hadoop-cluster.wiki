@@ -28,8 +28,5 @@ for node in node1 node2; do
 done
 ```
 
-### Format HDFS 
-1. From `node0` write:
-```bash
-hdfs namenode -format
-```
+### Restart all nodes (master and slaves)
+1. Restart each Ubuntu virtual machine from *Shut Down...* and *Restart* option menu. 
