@@ -54,3 +54,4 @@ Run 'do-release-upgrade' to upgrade to it.
 hadoop@node0:~$
 ```
 7. Write `exit` to close SSH session. 
+8. Repeat steps 1 to 7 for `node1` and `node2`.
