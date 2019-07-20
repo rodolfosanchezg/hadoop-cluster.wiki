@@ -1,27 +1,21 @@
-### Set up of YARN containers as a single node
-1. Edit `yarn-site.xml` file:
+### Install Apache Hadoop in`node1` and `node2`
+1. Copy from `node0` the Apache Hadoop `tar.gz` file to `node1` and `node2`
 ```bash
-nano /home/hadoop/hadoop/etc/hadoop/yarn-site.xml
+cd /home/hadoop/
+scp hadoop-*.tar.gz node1:/home/hadoop
+scp hadoop-*.tar.gz node2:/home/hadoop
 ```
-2. Between the labels <configuration> add the following information:
+2. Connect to `node1` using SSH
 ```bash
-<property>
-    <name>yarn.nodemanager.resource.memory-mb</name>
-    <value>1536</value>
-</property>
-<property>
-    <name>yarn.scheduler.maximum-allocation-mb</name>
-    <value>1536</value>
-</property>
-<property>
-    <name>yarn.scheduler.minimum-allocation-mb</name>
-    <value>128</value>
-</property>
-<property>
-    <name>yarn.nodemanager.vmem-check-enabled</name>
-    <value>false</value>
-</property>
+ssh hadoop@node1
 ```
-> Note: This configuration has been fitted for the availables resources of this virtual machine. For more information, check Installation of Ubuntu section. 
-
-3. Save and exit of the editor with `Ctrl + O` and `Ctrl + X`.
+3. Uncompress `tar.gz` file in `node1` virtual machine.
+```bash
+tar -xzf hadoop-2.8.1.tar.gz
+```
+4. Rename `hadoop-2.8.1` folder to `hadoop`
+```bash
+mv hadoop-2.8.1 hadoop
+```
+5. Return to `node0` with `exit` command.
+6. Repeat steps 2 to 5 for `node2`.
