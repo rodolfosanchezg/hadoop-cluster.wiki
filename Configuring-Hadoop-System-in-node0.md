@@ -25,4 +25,5 @@ nano ~/hadoop/etc/hadoop/hadoop-env.sh
 export JAVA_HOME=${JAVA_HOME}
 ```
 and replace `${JAVA_HOME}` with `/usr/lib/jvm/java-8-openjdk-amd64/jre`
+
 5. Save and exit of the file with `Ctrl + O` and `Ctrl + X`.
