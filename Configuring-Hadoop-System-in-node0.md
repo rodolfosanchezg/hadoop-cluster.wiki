@@ -41,4 +41,27 @@ nano ~/hadoop/etc/hadoop/core-site.xml
 </property>
 ```
 > Note: For this portion of code, check the identation in the xml file. 
-3. 
+3. Save and exit of the file with `Ctrl + O` and `Ctrl + X`.
+
+### Set HDFS path
+1. Edit `hdfs-site.xml` file: 
+```bash
+nano ~/hadoop/etc/hadoop/hdfs-site.xml
+```
+2. Between the labels `<configuration>` add the following information:
+```xml
+<property>
+    <name>dfs.namenode.name.dir</name>
+    <value>/home/hadoop/data/nameNode</value>
+</property>
+<property>
+    <name>dfs.datanode.data.dir</name>
+    <value>/home/hadoop/data/dataNode</value>
+</property>
+<property>
+    <name>dfs.replication</name>
+    <value>1</value>
+</property>
+```
+> Note: For this portion of code, check the identation in the xml file. 
+3. Save and exit of the file with `Ctrl + O` and `Ctrl + X`.
