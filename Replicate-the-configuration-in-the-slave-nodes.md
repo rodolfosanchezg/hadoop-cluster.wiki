@@ -19,3 +19,17 @@ mv hadoop-2.8.1 hadoop
 ```
 5. Return to `node0` with `exit` command.
 6. Repeat steps 2 to 5 for `node2`.
+
+### Copy Hadoop configuration files from `node0` to `node1` and `node2`
+1. From `node0` write:
+```bash
+for node in node1 node2; do
+    scp ~/hadoop/etc/hadoop/* $node:/home/hadoop/hadoop/etc/hadoop/;
+done
+```
+
+### Format HDFS 
+1. From `node0` write:
+```bash
+hdfs namenode -format
+```
