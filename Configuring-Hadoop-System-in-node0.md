@@ -8,7 +8,7 @@ update-alternatives --display java
 hadoop@node0:~$ update-alternatives --display java
 java - auto mode
   link best version is /usr/lib/jvm/java-8-openjdk-amd64/jre/bin/java
-  link currently points to``` **`/usr/lib/jvm/java-8-openjdk-amd64/jre/bin/java`** ```bash
+  link currently points to /usr/lib/jvm/java-8-openjdk-amd64/jre/bin/java
   link java is /usr/bin/java
   slave java.1.gz is /usr/share/man/man1/java.1.gz
 /usr/lib/jvm/java-8-openjdk-amd64/jre/bin/java - priority 1081
