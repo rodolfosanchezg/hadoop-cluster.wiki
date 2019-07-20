@@ -11,3 +11,14 @@ tar -xzf hadoop-2.8.1.tar.gz
 ```bash
 mv hadoop-2.8.1 hadoop
 ```
+
+### Set Hadoop path as environment variable
+1. Edit the file `/home/hadoop/.profile` with `nano` command:
+```bash
+nano /home/hadoop/.profile
+```
+2. Add to the end of file the following:
+```bash
+PATH=/home/hadoop/hadoop/bin:/home/hadoop/hadoop/sbin:$PATH
+```
+3. Save changes and exit of the ediitor with `Ctrl + O` and `Ctrl + X`.
