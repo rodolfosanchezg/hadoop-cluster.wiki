@@ -1,4 +1,4 @@
-### Install Apache Hadoop in`node1` and `node2`
+### Install Apache Hadoop in `node1` and `node2`
 1. Copy from `node0` the Apache Hadoop `tar.gz` file to `node1` and `node2`
 ```bash
 cd /home/hadoop/
