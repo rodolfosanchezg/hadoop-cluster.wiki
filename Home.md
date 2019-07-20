@@ -6,3 +6,4 @@
 - [Configuring the Identification of the master node and the slave nodes](https://github.com/rodolfosanchezg/hadoop-cluster/wiki/Configuring-the-Identification-of-the-master-node-and-the-slave-nodes)
 - [Configuring SSH authentication in node0](https://github.com/rodolfosanchezg/hadoop-cluster/wiki/Configuring-SSH-authentication-in-node0)
 - [Hadoop Installation](https://github.com/rodolfosanchezg/hadoop-cluster/wiki/Hadoop-Installation)
+- [Configuring Hadoop System in node0](https://github.com/rodolfosanchezg/hadoop-cluster/wiki/Configuring-Hadoop-System-in-node0)
