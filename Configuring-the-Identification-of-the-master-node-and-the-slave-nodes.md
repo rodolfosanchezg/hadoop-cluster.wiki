@@ -29,7 +29,7 @@ ifconfig
 ```bash
 sudo nano /etc/hosts
 ```
-2. You will find two first lines with `127.0.0.1` and `127.0.1.1`. The first one should have as hostname `localhost`. The other one should have the hostname of the node (`node0`, `node1` or `node2`). If not, change it properly. 
+2. You will find two first lines with `127.0.0.1` and `127.0.1.1`. The first one should have as hostname `localhost`. The other one should be deleted. 
 3. Then, add the three nodes information as follows:
 ```bash
 192.168.192.134  node0
