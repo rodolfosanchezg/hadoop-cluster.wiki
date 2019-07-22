@@ -105,6 +105,10 @@ nano ~/hadoop/etc/hadoop/yarn-site.xml
     <name>yarn.nodemanager.aux-services</name>
     <value>mapreduce_shuffle</value>
 </property>
+<property>
+    <name>yarn.nodemanager.aux-services.mapreduce_shuffle.class</name> 
+    <value>org.apache.hadoop.mapred.ShuffleHandler</value>
+</property>
 ```
 > Note: For this portion of code, check the indentation in the xml file. 
 3. Save and exit of the file with `Ctrl + O` and `Ctrl + X`.
