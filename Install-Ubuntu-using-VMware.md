@@ -22,6 +22,6 @@ You will need:
 10. You will receive a resume for your configuration. Be sure all information is correct. 
 >**Note**: You can modify any hardware specification by clicking on **Customize Hardware...** button. This will depend on how many resources you can have in your machine. 
 11. Be sure that **Power on this virtual machine after creation** check is enabled, and finally click on **Finish** button. 
+After clicking on **Next** button, the installation process will start.
 >**Note**: For this full scenario, we will build a three cluster nodes environment. So, repeat for two more virtual machines, changing on step 7 the names of *node-slave1* and *node-slave2*.
 
-After clicking on **Next** button, the installation process will start.
