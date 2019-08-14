@@ -37,9 +37,10 @@ nano ~/hadoop/etc/hadoop/core-site.xml
 ```xml
 <property>
     <name>fs.default.name</name>
-    <value>hdfs://node0:9000</value>
+    <value>hdfs://192.168.192.130:9000</value>
 </property>
 ```
+The IP information for the value tag is the IP address of node-master.
 > Note: For this portion of code, check the indentation in the xml file. 
 3. Save and exit of the file with `Ctrl + O` and `Ctrl + X`.
 
@@ -60,27 +61,35 @@ nano ~/hadoop/etc/hadoop/hdfs-site.xml
 </property>
 <property>
     <name>dfs.replication</name>
-    <value>1</value>
+    <value>2</value>
 </property>
 ```
+The value for the property *dfs.replication* should be the same number of slave nodes. 
 > Note: For this portion of code, check the indentation in the xml file. 
 3. Save and exit of the file with `Ctrl + O` and `Ctrl + X`.
 
 ### Set YARN as Job Scheduler
-1. Rename the file `mapred-site.xml.template ` to `mapred-site.xml`, located in `~/hadoop/etc/hadoop`:
-```bash
-cd ~/hadoop/etc/hadoop
-mv mapred-site.xml.template mapred-site.xml
-```
-2. Edit `mapred-site.xml` file: 
+1. Edit `mapred-site.xml` file: 
 ```bash
 nano mapred-site.xml
 ```
-3. Between the labels `<configuration>` add the following information:
+2. Between the labels `<configuration>` add the following information:
 ```xml
 <property>
     <name>mapreduce.framework.name</name>
     <value>yarn</value>
+</property>
+<property>
+    <name>yarn.app.mapreduce.am.env</name>
+    <value>HADOOP_MAPRED_HOME=$HADOOP_HOME</value>
+</property>
+<property>
+    <name>mapreduce.map.env</name>
+    <value>HADOOP_MAPRED_HOME=$HADOOP_HOME</value>
+</property>
+<property>
+    <name>mapreduce.reduce.env</name>
+    <value>HADOOP_MAPRED_HOME=$HADOOP_HOME</value>
 </property>
 ```
 > Note: For this portion of code, check the indentation in the xml file. 
@@ -99,28 +108,25 @@ nano ~/hadoop/etc/hadoop/yarn-site.xml
 </property>
 <property>
     <name>yarn.resourcemanager.hostname</name>
-    <value>node0</value>
+    <value>192.168.192.130</value>
 </property>
 <property>
     <name>yarn.nodemanager.aux-services</name>
     <value>mapreduce_shuffle</value>
 </property>
-<property>
-    <name>yarn.nodemanager.aux-services.mapreduce_shuffle.class</name> 
-    <value>org.apache.hadoop.mapred.ShuffleHandler</value>
-</property>
 ```
+The information provided in propery yarn.resourcemanager.hostname is the IP address of `node-master`.
 > Note: For this portion of code, check the indentation in the xml file. 
 3. Save and exit of the file with `Ctrl + O` and `Ctrl + X`.
 
-### Configure slave nodes
+### Configure workers
 1. Edit `nano ~/hadoop/etc/hadoop/slaves` file: 
 ```bash
 nano ~/hadoop/etc/hadoop/slaves
 ```
 2. Add information about hostnames of slave nodes:
 ```bash
-node1
-node2
+node-slave1
+node-slave2
 ```
 3. Save and exit of the file with `Ctrl + O` and `Ctrl + X`.
