@@ -8,25 +8,53 @@ sudo apt-get update
 ```bash
 sudo apt-get upgrade
 ```
-### SSH Client and Server Installation
-1. Install the SSH Client and Server which will allow establishing a secure connection between nodes. 
+### Hostname configuration and IP address information
+
+*For Master Node*
+1. Edit and replace hostname information with `node-master`. This will be the principal node of the cluster system. 
 ```bash
-sudo apt-get install openssh-server openssh-client
+sudo nano /etc/hostname
 ```
+2. Save and exit of the editor with `Ctrl + O` and `Ctrl + X`.
+3. Take note of `inet addr:` information provided in the first paragraph of the current ethernet interface.
+```bash
+ifconfig
+```
+> Note: For this guided example, the `node-master` virtual machine has IP address `192.168.192.130`
+
+*For Slave Nodes*
+1. Edit and replace hostname information with `node-slave1` or `node-slave2`. These will be the slave nodes of the cluster system. 
+```bash
+sudo nano /etc/hostname
+```
+2. Save and exit of the editor with `Ctrl + O` and `Ctrl + X`.
+3. Take note of `inet addr:` information provided in the first paragraph of the current ethernet interface.
+```bash
+ifconfig
+```
+> Note: For this guided example, the `node-slave1` and `node-slave2` virtual machines have IP address `192.168.192.138` and `192.168.192.139`, respectively.
 ### Java JDK Installation
 1. Install Java JDK which will allow to develop the applications and run them in the cluster. 
 ```bash
-sudo apt-get install openjdk-8-jdk
+sudo apt-get install default-jdk
 ```
-2. Test if JAVA installation was successful. 
+### Create the hostname file on each node (master and slaves)
+1. Edit `/etc/hosts` file with `nano`:
 ```bash
-java -version
+sudo nano /etc/hosts
 ```
-   Something like this will be displayed in the **terminal** window.
+2. Keep the first lines with `127.0.0.1` and `localhost` name. The other one should be deleted. 
+3. Then, add the three nodes information as follows:
 ```bash
-openjdk version "1.8.0_212"  
-OpenJDK Runtime Environment (build 1.8.0_212-8u212-b03-0ubuntu1.16.04.1-b03)  
-OpenJDK 64-Bit Server VM (build 25.212-b03, mixed mode)
+192.168.192.130  node-master
+192.168.192.138  node-slave1
+192.168.192.139  node-slave2
+```
+4. Save and exit of the editor with `Ctrl + O` and `Ctrl + X`.
+### SSH Client and Server Installation
+1. Install the SSH Client and Server which will allow establishing a secure connection between nodes. 
+```bash
+sudo apt-get install openssh-server 
 ```
 ### Create JAVA_HOME as an environment variable
 1. In order to execute JAVA in Ubuntu, add $JAVA_HOME as environment variable with:
@@ -40,19 +68,4 @@ source /etc/environment
 3. Test the $JAVA_HOME variable
 ```bash
 echo $JAVA_HOME
-```
-### Create the hadoop user
-1. For authentication between nodes, a `hadoop` user should be created with:
-```bash
-sudo adduser hadoop
-```
-2. Provide as password `hadoop` for all three nodes. It should be entered twice.  
- ```bash
-Enter new UNIX password: hadoop
-Retype new UNIX password: hadoop
-```
-3. Provide more information about the `hadoop` user. 
-4. Finally, confirm if the information provided is correct. 
-```bash
-Is the information correct? [Y/n] Y
 ```
