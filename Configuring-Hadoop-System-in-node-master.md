@@ -71,7 +71,7 @@ The value for the property *dfs.replication* should be the same number of slave 
 ### Set YARN as Job Scheduler
 1. Edit `mapred-site.xml` file: 
 ```bash
-nano mapred-site.xml
+nano ~/hadoop/etc/hadoop/mapred-site.xml
 ```
 2. Between the labels `<configuration>` add the following information:
 ```xml
