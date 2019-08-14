@@ -32,11 +32,11 @@ hadoop@node-master's password: hadoop
 ```bash
 Number of key(s) added: 1
 ```
-5. Test the successful action with log in as SSH secure connection with:
+5. Test the successful action with login as SSH secure connection with:
 ```bash
 ssh hadoop@node-master
 ```
-6. You will recieve the following information if secure connection is successful.
+6. You will receive the following information if a secure connection is successful.
 ```bash
 hadoop@node-master:~$ ssh hadoop@node-master
 Welcome to Ubuntu 16.04.6 LTS (GNU/Linux 4.15.0-54-generic x86_64)
@@ -54,7 +54,7 @@ Run 'do-release-upgrade' to upgrade to it.
 hadoop@node-master:~$
 ```
 7. Write `exit` to close SSH session. 
-8. Copy the public key into authorized key for the system.
+8. Copy the public key into the authorized key folder for the system.
 ```bash
 cat ~/.ssh/id_rsa.pub >> ~/.ssh/authorized_keys
 ```
