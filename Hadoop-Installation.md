@@ -8,7 +8,7 @@ wget http://apache.cs.utah.edu/hadoop/common/current/hadoop-3.1.2.tar.gz
 ```bash
 tar -xzf hadoop-3.1.2.tar.gz
 ```
-3. Rename folder `hadoop-2.8.1` to `hadoop`
+3. Rename folder `hadoop-3.1.2` to `hadoop`
 ```bash
 mv hadoop-3.1.2 hadoop
 ```
