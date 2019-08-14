@@ -1,29 +1,29 @@
-### Install Apache Hadoop in `node1` and `node2`
-1. Copy from `node0` the Apache Hadoop `tar.gz` file to `node1` and `node2`
+### Install Apache Hadoop in `node-slave1` and `node-slave2`
+1. Copy from `node-master` the Apache Hadoop `tar.gz` file to `node-slave1` and `node-slave2`
 ```bash
 cd /home/hadoop/
-scp hadoop-*.tar.gz node1:/home/hadoop
-scp hadoop-*.tar.gz node2:/home/hadoop
+scp hadoop-*.tar.gz node-slave1:/home/hadoop
+scp hadoop-*.tar.gz node-slave2:/home/hadoop
 ```
-2. Connect to `node1` using SSH
+2. Connect to `node-slave1` using SSH
 ```bash
-ssh hadoop@node1
+ssh hadoop@node-slave1
 ```
-3. Uncompress `tar.gz` file in `node1` virtual machine.
+3. Uncompress `tar.gz` file in `node-slave1` virtual machine.
 ```bash
-tar -xzf hadoop-2.8.1.tar.gz
+tar -xzf hadoop-3.1.2.tar.gz
 ```
-4. Rename `hadoop-2.8.1` folder to `hadoop`
+4. Rename `hadoop-3.1.2` folder to `hadoop`
 ```bash
-mv hadoop-2.8.1 hadoop
+mv hadoop-3.1.2 hadoop
 ```
-5. Return to `node0` with `exit` command.
-6. Repeat steps 2 to 5 for `node2`.
+5. Return to `node-master` with `exit` command.
+6. Repeat steps 2 to 5 for `node-slave2`.
 
-### Copy Hadoop configuration files from `node0` to `node1` and `node2`
-1. From `node0` write:
+### Copy Hadoop configuration files from `node-master` to `node-slave1` and `node-slave2`
+1. From `node-master` write:
 ```bash
-for node in node1 node2; do
+for node in node-slave1 node-slave2; do
     scp ~/hadoop/etc/hadoop/* $node:/home/hadoop/hadoop/etc/hadoop/;
 done
 ```
