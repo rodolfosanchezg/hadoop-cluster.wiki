@@ -54,4 +54,12 @@ Run 'do-release-upgrade' to upgrade to it.
 hadoop@node-master:~$
 ```
 7. Write `exit` to close SSH session. 
-8. Repeat steps 1 to 7 for `node-slave1` and `node-slave2`.
+8. Copy the public key into authorized key for the system.
+```bash
+cat ~/.ssh/id_rsa.pub >> ~/.ssh/authorized_keys
+```
+9. Assign the respective permissions to the file
+```bash
+chmod 0600 ~/.ssh/authorized_keys
+```
+10. Repeat steps 1 to 7 for `node-slave1` and `node-slave2`.
