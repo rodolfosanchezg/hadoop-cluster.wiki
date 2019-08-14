@@ -1,4 +1,5 @@
-### Set up of YARN containers as a single node
+>**Note**: The following configuration is related to a 2GB RAM virtual machine, and one node-master and two node-slaves (workers).
+
 1. Edit `yarn-site.xml` file:
 ```bash
 nano /home/hadoop/hadoop/etc/hadoop/yarn-site.xml
@@ -26,12 +27,11 @@ nano /home/hadoop/hadoop/etc/hadoop/yarn-site.xml
 
 3. Save and exit of the editor with `Ctrl + O` and `Ctrl + X`.
 
-### Set up the limit of memory consumption of YARN containers as a single node
-1. Edit `mapred-site.xml` file:
+4. Edit `mapred-site.xml` file:
 ```bash
 nano /home/hadoop/hadoop/etc/hadoop/mapred-site.xml
 ```
-2. Between the labels <configuration> add the following information:
+5. Between the labels <configuration> add the following information:
 ```bash
 <property>
     <name>yarn.app.mapreduce.am.resource.mb</name>
@@ -48,4 +48,4 @@ nano /home/hadoop/hadoop/etc/hadoop/mapred-site.xml
 ```
 > Note: This configuration has been fitted for the availables resources of this virtual machine. For more information, check Installation of Ubuntu section. 
 
-3. Save and exit of the editor with `Ctrl + O` and `Ctrl + X`.
+6. Save and exit of the editor with `Ctrl + O` and `Ctrl + X`.
