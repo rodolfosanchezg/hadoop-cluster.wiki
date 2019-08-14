@@ -9,7 +9,6 @@ sudo apt-get update
 sudo apt-get upgrade
 ```
 ### Hostname configuration and IP address information
-
 *For Master Node*
 1. Edit and replace hostname information with `node-master`. This will be the principal node of the cluster system. 
 ```bash
@@ -38,12 +37,23 @@ ifconfig
 ```bash
 sudo apt-get install default-jdk
 ```
+### Create JAVA_HOME as an environment variable
+1. Find the JAVA installation path. Copy the value from *current link*, excluding ´/bin/java´ part.  
+```bash
+update-alternatives --display java
+```
+2. Edit ´~/hadoop/etc/hadoop/hadoop-env.sh´ and replace this line:
+ ```bash
+export JAVA_HOME=${JAVA_HOME}
+```
+with copied information. You will get something like this ´export JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64/jre´
+
 ### Create the hostname file on each node (master and slaves)
 1. Edit `/etc/hosts` file with `nano`:
 ```bash
 sudo nano /etc/hosts
 ```
-2. Keep the first lines with `127.0.0.1` and `localhost` name. The other one should be deleted. 
+2. Keep the first line with `127.0.0.1` and `localhost` name. The other ones should be deleted. 
 3. Then, add the three nodes information as follows:
 ```bash
 192.168.192.130  node-master
@@ -55,17 +65,4 @@ sudo nano /etc/hosts
 1. Install the SSH Client and Server which will allow establishing a secure connection between nodes. 
 ```bash
 sudo apt-get install openssh-server 
-```
-### Create JAVA_HOME as an environment variable
-1. In order to execute JAVA in Ubuntu, add $JAVA_HOME as environment variable with:
-```bash
-echo "JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64" | sudo tee -a /etc/environment
-```
-2. Update environment file
- ```bash
-source /etc/environment
-```
-3. Test the $JAVA_HOME variable
-```bash
-echo $JAVA_HOME
 ```
