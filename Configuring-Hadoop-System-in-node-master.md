@@ -40,7 +40,7 @@ nano ~/hadoop/etc/hadoop/core-site.xml
     <value>hdfs://192.168.192.130:9000</value>
 </property>
 ```
-The IP information for the value tag is the IP address of node-master.
+The IP information for the *value* tag is the IP address of `node-master`.
 > Note: For this portion of code, check the indentation in the xml file. 
 3. Save and exit of the file with `Ctrl + O` and `Ctrl + X`.
 
@@ -64,7 +64,7 @@ nano ~/hadoop/etc/hadoop/hdfs-site.xml
     <value>2</value>
 </property>
 ```
-The value for the property *dfs.replication* should be the same number of slave nodes. 
+The value for the property *dfs.replication* should be the same number of slave nodes (workers). 
 > Note: For this portion of code, check the indentation in the xml file. 
 3. Save and exit of the file with `Ctrl + O` and `Ctrl + X`.
 
@@ -115,7 +115,7 @@ nano ~/hadoop/etc/hadoop/yarn-site.xml
     <value>mapreduce_shuffle</value>
 </property>
 ```
-The information provided in propery yarn.resourcemanager.hostname is the IP address of `node-master`.
+The information provided in property *yarn.resourcemanager.hostname* is the IP address of `node-master`.
 > Note: For this portion of code, check the indentation in the xml file. 
 3. Save and exit of the file with `Ctrl + O` and `Ctrl + X`.
 
