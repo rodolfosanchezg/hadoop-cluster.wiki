@@ -24,7 +24,7 @@ ssh-copy-id -i $HOME/.ssh/id_rsa.pub hadoop@node-master
 The authenticity of host 'node-master (192.168.192.130)' can't be established.
 Are you sure you want to continue connecting (yes/no)? yes
 ```
-3. Provide `hadoop` password for `node0`:
+3. Provide `hadoop` password for `node-master`:
 ```bash
 hadoop@node-master's password: hadoop
 ```
