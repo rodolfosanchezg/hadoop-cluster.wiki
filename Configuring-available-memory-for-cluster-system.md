@@ -1,4 +1,4 @@
->**Note**: The following configuration is related to a 2GB RAM virtual machine, and one node-master and two node-slaves (workers).
+>**Note**: The following configuration is related to a 2GB RAM virtual machine, and one node-master and two node-slaves (workers). All of this modification should be performed in `node-master`. 
 
 1. Edit `yarn-site.xml` file:
 ```bash
