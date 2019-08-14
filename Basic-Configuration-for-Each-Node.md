@@ -38,15 +38,15 @@ ifconfig
 sudo apt-get install default-jdk
 ```
 ### Create JAVA_HOME as an environment variable
-1. Find the JAVA installation path. Copy the value from *current link*, excluding ´/bin/java´ part.  
+1. Find the JAVA installation path. Copy the value from *current link*, excluding `/bin/java` part.  
 ```bash
 update-alternatives --display java
 ```
-2. Edit ´~/hadoop/etc/hadoop/hadoop-env.sh´ and replace this line:
+2. Edit `~/hadoop/etc/hadoop/hadoop-env.sh` and replace this line:
  ```bash
 export JAVA_HOME=${JAVA_HOME}
 ```
-with copied information. You will get something like this ´export JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64/jre´
+with copied information. You will get something like this `export JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64/jre`
 
 ### Create the hostname file on each node (master and slaves)
 1. Edit `/etc/hosts` file with `nano`:
