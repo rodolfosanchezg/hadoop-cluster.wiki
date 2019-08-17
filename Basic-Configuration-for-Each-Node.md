@@ -1,3 +1,20 @@
+### Create `hadoop` user
+1. Enter to root mode:
+```bash
+sudo -i
+```
+2. Create the `hadoop` user and provide password information as `hadoop`
+```bash
+sudo adduser hadoop
+```
+3. Add `hadoop` user to sudo group
+```bash
+usermod -aG sudo hadoop
+```
+4. Exit from root mode
+```bash
+exit
+```
 ### Update repositories list and install updated packages
 1. Update the list of repositories with:
 ```bash
