@@ -35,7 +35,7 @@ ifconfig
 ### Java JDK Installation
 1. Install Java JDK which will allow to develop the applications and run them in the cluster. 
 ```bash
-sudo apt-get install default-jdk
+sudo apt install openjdk-8-jdk
 ```
 ### Create the hostname file on each node (master and slaves)
 1. Edit `/etc/hosts` file with `nano`:
