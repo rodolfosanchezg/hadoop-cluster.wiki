@@ -120,11 +120,11 @@ The information provided in property *yarn.resourcemanager.hostname* is the IP a
 3. Save and exit of the file with `Ctrl + O` and `Ctrl + X`.
 
 ### Configure workers
-1. Edit `nano ~/hadoop/etc/hadoop/slaves` file: 
+1. Edit `nano ~/hadoop/etc/hadoop/workers` file: 
 ```bash
-nano ~/hadoop/etc/hadoop/slaves
+nano ~/hadoop/etc/hadoop/workers
 ```
-2. Add information about hostnames of slave nodes:
+2. Add information about hostnames of worker nodes:
 ```bash
 node-slave1
 node-slave2
