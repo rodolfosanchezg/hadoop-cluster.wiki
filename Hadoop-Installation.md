@@ -6,9 +6,9 @@ wget http://archive.apache.org/dist/hadoop/common/hadoop-3.2.1/hadoop-3.2.1.tar.
 ```
 2. Uncompress the `.tar.gz` file with
 ```bash
-tar -xzf hadoop-3.1.2.tar.gz
+tar -xzf hadoop-3.2.1.tar.gz
 ```
-3. Rename folder `hadoop-3.1.2` to `hadoop`
+3. Rename folder `hadoop-3.2.1` to `hadoop`
 ```bash
 mv hadoop-3.1.2 hadoop
 ```
