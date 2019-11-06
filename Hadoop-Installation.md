@@ -2,7 +2,7 @@
 1. Download and install Apache Hadoop 3.1.2 distribution in Home directory with:
 ```bash
 cd
-wget http://apache.cs.utah.edu/hadoop/common/current/hadoop-3.1.2.tar.gz
+wget http://archive.apache.org/dist/hadoop/common/hadoop-3.2.1/hadoop-3.2.1.tar.gz
 ```
 2. Uncompress the `.tar.gz` file with
 ```bash
