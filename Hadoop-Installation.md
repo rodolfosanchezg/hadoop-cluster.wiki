@@ -10,7 +10,7 @@ tar -xzf hadoop-3.2.1.tar.gz
 ```
 3. Rename folder `hadoop-3.2.1` to `hadoop`
 ```bash
-mv hadoop-3.1.2 hadoop
+mv hadoop-3.2.1 hadoop
 ```
 
 ### Set Hadoop path as environment variable
